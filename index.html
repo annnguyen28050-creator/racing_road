@@ -752,22 +752,22 @@
     <!-- GUIDE -->
     <div id="screen-guide">
         <div class="guide-box">
-            <div class="guide-title">HƯỚNG DẪN ĐỘNG TÁC TẬP LUYỆN</div>
+            <div class="guide-title">EXCERCISE INSTRUCTIONS</div>
             <div class="guide-steps-container">
                 <div class="guide-card">
                     <div class="guide-img-box"><img src="run.png" alt="Chạy bộ tại chỗ"></div>
-                    <div class="guide-step-text"><span>Động tác 1</span>Chạy bộ tại chỗ nâng cao đùi để xe tiến về phía trước.</div>
+                    <div class="guide-step-text"><span>ACTION 1</span>Jog in place with high knees to move the vehicle forward.</div>
                 </div>
                 <div class="guide-card">
-                    <div class="guide-img-box"><img src="right.png" alt="Giơ tay phải"></div>
-                    <div class="guide-step-text"><span>Động tác 2</span>Giơ tay phải lên cao để xe chuyển sang làn phải.</div>
+                    <div class="guide-img-box"><img src="right.png" alt="Raise right arm"></div>
+                    <div class="guide-step-text"><span>ACTION 2</span>Raise your right arm to move the vehicle to the right lane.</div>
                 </div>
                 <div class="guide-card">
-                    <div class="guide-img-box"><img src="left.png" alt="Giơ tay trái"></div>
-                    <div class="guide-step-text"><span>Động tác 3</span>Giơ tay trái lên cao để xe chuyển sang làn trái.</div>
+                    <div class="guide-img-box"><img src="left.png" alt="Raise left arm"></div>
+                    <div class="guide-step-text"><span>ACTION 3</span>Raise your left arm to move the vehicle to the left lane.</div>
                 </div>
             </div>
-            <button class="guide-btn" onclick="startCountdown()">BẮT ĐẦU CHƠI</button>
+            <button class="guide-btn" onclick="startCountdown()">START GAME</button>
         </div>
     </div>
 
@@ -785,7 +785,7 @@
                 <div id="gameOverBox">
                     <div id="gameOverTitle">GAME OVER</div>
                     <div id="gameOverInfo">
-                        Xe đã hết 5 cơ hội.<br>Hãy nghỉ một chút rồi thử lại nhé!
+                        You have run out of 5 opportunities.<br>Take a break and try again!
                         <br><br>
                         <strong>ĐIỂM: <span id="finalScore">0</span></strong>
                     </div>
@@ -797,31 +797,31 @@
         <!-- SIDEBAR -->
         <div id="sidebar">
             <div id="camera-section">
-                <div class="hud-title" style="margin-bottom: 6px;">[ Camera theo dõi ]</div>
+                <div class="hud-title" style="margin-bottom: 6px;">[ TRACKING CAMERA ]</div>
                 <div id="camera-box">
                     <video id="webcam" autoplay playsinline></video>
                     <canvas id="output_canvas"></canvas>
                     <div class="threshold-line"></div>
-                    <div class="threshold-label">Mốc đùi</div>
+                    <div class="threshold-label">Thigh marker</div>
                 </div>
             </div>
 
             <div id="status-panel">
-                <div class="hud-title">[ BẢNG THÔNG SỐ VẬN ĐỘNG ]</div>
+                <div class="hud-title">[ MOVEMENT STATISTICS ]</div>
                 <div class="pill-card">
-                    <span class="pill-label">Giơ tay phải:</span>
-                    <span id="rightHandCountText" class="pill-value">0 lần</span>
+                    <span class="pill-label">Raise right arm:</span>
+                    <span id="rightHandCountText" class="pill-value">0 times</span>
                 </div>
                 <div class="pill-card">
-                    <span class="pill-label">Giơ tay trái:</span>
-                    <span id="leftHandCountText" class="pill-value">0 lần</span>
+                    <span class="pill-label">Raise left arm:</span>
+                    <span id="leftHandCountText" class="pill-value">0 times</span>
                 </div>
                 <div class="pill-card">
-                    <span class="pill-label">Số bước chạy:</span>
-                    <span id="stepCountText" class="pill-value">0 bước</span>
+                    <span class="pill-label">Step count:</span>
+                    <span id="stepCountText" class="pill-value">0 steps</span>
                 </div>
                 <div id="alertBox">
-                    HÃY GIƠ TAY TRÁI HOẶC PHẢI LÊN CAO ĐỂ ĐỔI LÀN!
+                    RAISE YOUR LEFT OR RIGHT ARM HIGH TO CHANGE LANES!
                 </div>
             </div>
         </div>
